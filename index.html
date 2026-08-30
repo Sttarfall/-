@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>АРЫСЛАН.EXE — Ты искал сайт. А нашёл человека.</title>
+<meta name="description" content="Digital-портфолио Арыслана, 17 лет. Не сайт-визитка — маленькое путешествие.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= CUSTOM CURSOR ================= -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ================= LOADING SCREEN ================= -->
+<div id="loader" class="loader" role="status" aria-live="polite">
+  <div class="loader-inner">
+    <div class="loader-logo">АРЫСЛАН<span class="dot-accent">.EXE</span></div>
+    <ul class="loader-lines" id="loaderLines">
+      <li data-text="initializing..."></li>
+      <li data-text="loading personality..."></li>
+      <li data-text="loading projects..."></li>
+      <li data-text="loading dreams..."></li>
+      <li data-text="loading..."></li>
+      <li data-text="DONE." class="done"></li>
+    </ul>
+    <div class="loader-bar"><span id="loaderProgress"></span></div>
+  </div>
+</div>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="mainNav">
+  <a href="#hero" class="nav-logo">АРЫСЛАН<span class="dot-accent">.EXE</span></a>
+  <nav class="nav-links" id="navLinks" aria-label="Основная навигация">
+    <a href="#about">О себе</a>
+    <a href="#journey">Путь</a>
+    <a href="#stats">Статы</a>
+    <a href="#skills">Навыки</a>
+    <a href="#projects">Проекты</a>
+    <a href="#final">Контакты</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="site" class="site" hidden>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="hero">
+    <p class="hero-eyebrow">// портфолио · версия 1.0 · автор: Арыслан</p>
+    <h1 class="hero-title">
+      <span class="reveal-line">ВАНЯ,</span>
+      <span class="reveal-line">У ТЕБЯ ЕСТЬ</span>
+      <span class="reveal-line accent-text">3 МИНУТЫ?</span>
+    </h1>
+    <p class="hero-sub">Обещаю, это не очередной сайт-визитка.</p>
+    <button class="btn btn-primary" id="startBtn">
+      <span>ПОЕХАЛИ</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <p class="hero-hint">попробуй подвигать курсором</p>
+    <div class="scroll-cue" aria-hidden="true"><span></span></div>
+  </section>
+
+  <!-- ================= ЗНАКОМСТВО ================= -->
+  <section class="section about" id="about">
+    <p class="section-eyebrow">01 · знакомство</p>
+    <h2 class="section-title reveal-up">Тогда познакомимся.</h2>
+    <div class="about-lines">
+      <p class="reveal-up">Я Арыслан.</p>
+      <p class="reveal-up">Мне 17.</p>
+      <p class="reveal-up">Я учусь делать сайты.</p>
+      <p class="reveal-up">Создаю контент.</p>
+      <p class="reveal-up">Изучаю монтаж.</p>
+      <p class="reveal-up">Готовлюсь к ЕГЭ.</p>
+      <p class="reveal-up accent-text">И пытаюсь понять, насколько далеко могу зайти, если действительно буду делать то, что мне нравится.</p>
+    </div>
+  </section>
+
+  <!-- ================= JOURNEY / TIMELINE ================= -->
+  <section class="section journey" id="journey">
+    <p class="section-eyebrow">02 · путь</p>
+    <h2 class="section-title reveal-up">Как я сюда пришёл</h2>
+    <p class="section-hint reveal-up">нажми на пункт, чтобы узнать больше</p>
+
+    <ol class="timeline" id="timeline">
+      <li class="timeline-item">
+        <div class="timeline-row"><span class="timeline-index">01</span><span class="timeline-label">HTML</span></div>
+        <div class="timeline-details"><p>Первые теги, первые сломанные вёрстки, первое «ого, это правда работает».</p></div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-row"><span class="timeline-index">02</span><span class="timeline-label">CSS</span></div>
+        <div class="timeline-details"><p>Понял, что можно не просто показать страницу, а сделать так, чтобы она выглядела так, как хочу я.</p></div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-row"><span class="timeline-index">03</span><span class="timeline-label">JavaScript</span></div>
+        <div class="timeline-details"><p>Страница ожила. Кнопки начали что-то делать. Это затянуло.</p></div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-row"><span class="timeline-index">04</span><span class="timeline-label">Python</span></div>
+        <div class="timeline-details"><p>Захотелось понять, что происходит «за кулисами» сайтов — так начался backend.</p></div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-row"><span class="timeline-index">05</span><span class="timeline-label">Flask / Django</span></div>
+        <div class="timeline-details"><p>Научился собирать сервер, обрабатывать запросы, связывать фронт и бэк в одно целое.</p></div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-row"><span class="timeline-index">06</span><span class="timeline-label">SQL</span></div>
+        <div class="timeline-details"><p>Данные должны где-то жить. Разобрался, как их хранить и доставать быстро.</p></div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-row"><span class="timeline-index">07</span><span class="timeline-label">Первые проекты</span></div>
+        <div class="timeline-details"><p>Первые реальные проекты. Кривые, несовершенные — но мои.</p></div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-row"><span class="timeline-index">08</span><span class="timeline-label">Контент</span></div>
+        <div class="timeline-details"><p>Начал снимать, писать сценарии, пробовать формат коротких видео.</p></div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-row"><span class="timeline-index">09</span><span class="timeline-label">Монтаж</span></div>
+        <div class="timeline-details"><p>Монтаж научил меня думать ритмом и динамикой — это перешло и в дизайн сайтов.</p></div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-row"><span class="timeline-index">10</span><span class="timeline-label">Этот сайт</span></div>
+        <div class="timeline-details"><p>Всё, чему я научился, я вложил в один проект. Ты сейчас на нём.</p></div>
+      </li>
+      <li class="timeline-item timeline-item--last">
+        <div class="timeline-row"><span class="timeline-index">??</span><span class="timeline-label">А дальше посмотрим.</span></div>
+        <div class="timeline-details"><p>Серьёзно. Я ещё не знаю. И мне это нравится.</p></div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ================= GAME / STATS ================= -->
+  <section class="section stats" id="stats">
+    <p class="section-eyebrow">03 · character sheet</p>
+    <h2 class="section-title reveal-up">Мой текущий уровень</h2>
+
+    <div class="game-panel reveal-up">
+      <div class="game-panel-header">
+        <div class="game-avatar" aria-hidden="true">👤</div>
+        <div>
+          <div class="game-name">АРЫСЛАН</div>
+          <div class="game-level">LVL <span class="accent-text">17</span></div>
+        </div>
+      </div>
+
+      <div class="game-quest">
+        <span class="quest-label">главный квест</span>
+        <p>«Построить жизнь, которой я буду гордиться.»</p>
+      </div>
+
+      <ul class="skill-bars" id="skillBars">
+        <li data-skill="IT" data-value="70"></li>
+        <li data-skill="Контент" data-value="60"></li>
+        <li data-skill="Монтаж" data-value="45"></li>
+        <li data-skill="Английский" data-value="55"></li>
+        <li data-skill="ЕГЭ" data-value="65"></li>
+      </ul>
+      <p class="game-disclaimer">* это метафора, а не объективная оценка. я не выставляю себе баллы по жизни.</p>
+
+      <div class="xp-bar-wrap">
+        <div class="xp-label"><span>XP</span><span>NEXT LEVEL → 18</span></div>
+        <div class="xp-bar"><span id="xpFill" data-value="68"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHAT I DO ================= -->
+  <section class="section skills" id="skills">
+    <p class="section-eyebrow">04 · чем занимаюсь</p>
+    <h2 class="section-title reveal-up">Что я умею</h2>
+
+    <div class="tabs" id="tabs" role="tablist" aria-label="Категории навыков">
+      <button class="tab active" role="tab" aria-selected="true" data-tab="frontend">FRONTEND</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="backend">BACKEND</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="content">CONTENT</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="editing">EDITING</button>
+    </div>
+
+    <div class="tab-panels">
+      <ul class="tab-panel active" data-panel="frontend" role="tabpanel">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive design</li><li>UI</li>
+      </ul>
+      <ul class="tab-panel" data-panel="backend" role="tabpanel" hidden>
+        <li>Python</li><li>Flask</li><li>Django</li><li>SQL</li><li>API</li>
+      </ul>
+      <ul class="tab-panel" data-panel="content" role="tabpanel" hidden>
+        <li>Сценарии</li><li>Съёмка</li><li>Идеи</li><li>YouTube / Shorts</li>
+      </ul>
+      <ul class="tab-panel" data-panel="editing" role="tabpanel" hidden>
+        <li>Premiere Pro</li><li>Монтаж</li><li>Субтитры</li><li>Динамика</li><li>Звук</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="section projects" id="projects">
+    <p class="section-eyebrow">05 · проекты</p>
+    <h2 class="section-title reveal-up">Три вещи, которые я сделал</h2>
+
+    <div class="project-list">
+      <article class="project reveal-up">
+        <div class="project-head">
+          <span class="project-num">PROJECT 01</span>
+          <h3>Messenger</h3>
+        </div>
+        <p class="project-desc">Учебный мессенджер с обменом сообщениями в реальном времени — попытка понять, как устроены сервисы, которыми я пользуюсь каждый день.</p>
+        <dl class="project-meta">
+          <div><dt>Задача</dt><dd>Разобраться в клиент-серверной архитектуре и realtime-обмене данными.</dd></div>
+          <div><dt>Технологии</dt><dd>Python, Flask, WebSocket, SQL</dd></div>
+          <div><dt>Что сделал</dt><dd>Backend, база данных, логику сообщений и базовый интерфейс.</dd></div>
+        </dl>
+        <div class="project-actions">
+          <a href="https://github.com/Sttarfall/messengerr" class="btn btn-ghost" data-placeholder="project-link">СМОТРЕТЬ ПРОЕКТ</a>
+          <a href="https://github.com/Sttarfall/messengerr" class="btn btn-ghost" data-placeholder="project-code">КОД</a>
+        </div>
+      </article>
+
+      <article class="project reveal-up">
+        <div class="project-head">
+          <span class="project-num">PROJECT 02</span>
+          <h3>Web project</h3>
+        </div>
+        <p class="project-desc">Веб-проект, где я впервые собрал полноценный интерфейс с нуля — от макета до адаптива.</p>
+        <dl class="project-meta">
+          <div><dt>Задача</dt><dd>Сделать интерфейс, который приятно использовать на любом экране.</dd></div>
+          <div><dt>Технологии</dt><dd>HTML, CSS, JavaScript</dd></div>
+          <div><dt>Что сделал</dt><dd>Вёрстку, анимации, адаптивность и логику взаимодействия.</dd></div>
+        </dl>
+        <div class="project-actions">
+          <a href="https://github.com/Sttarfall/belka-cafe" class="btn btn-ghost" data-placeholder="project-link">СМОТРЕТЬ ПРОЕКТ</a>
+          <a href="https://github.com/Sttarfall/belka-cafe" class="btn btn-ghost" data-placeholder="project-code">КОД</a>
+        </div>
+      </article>
+
+      <article class="project project--featured reveal-up">
+        <div class="project-head">
+          <span class="project-num">PROJECT 03</span>
+          <h3>Этот сайт</h3>
+        </div>
+        <p class="project-desc project-desc--emphasis">Самый странный проект в моём портфолио.<br>Потому что я сделал его специально для человека, который сейчас его проверяет.</p>
+        <dl class="project-meta">
+          <div><dt>Задача</dt><dd>Не просто показать навыки, а сделать так, чтобы меня запомнили.</dd></div>
+          <div><dt>Технологии</dt><dd>HTML, CSS, JavaScript — без лишних библиотек</dd></div>
+          <div><dt>Что сделал</dt><dd>Всё. Концепцию, дизайн, код, тексты, анимации.</dd></div>
+        </dl>
+        <div class="project-actions">
+          <a href="#hero" class="btn btn-primary">ТЫ УЖЕ ЗДЕСЬ</a>
+          <a href="#" class="btn btn-ghost" data-placeholder="project-code">КОД НА GITHUB</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= WHY ================= -->
+  <section class="section why" id="why">
+    <p class="section-eyebrow">06 · зачем</p>
+    <h2 class="section-title reveal-up">Почему я вообще это сделал?</h2>
+    <div class="why-text">
+      <p class="reveal-up">Я мог сделать обычное портфолио.<br>Показать технологии.<br>Показать проекты.<br>Написать пару слов о себе.</p>
+      <p class="reveal-up">Но таких сайтов будут десятки.</p>
+      <p class="reveal-up accent-text">Мне хотелось сделать не страницу обо мне, а маленькое путешествие, после которого ты действительно меня запомнишь.</p>
+    </div>
+  </section>
+
+  <!-- ================= FINAL ================= -->
+  <section class="section final" id="final">
+    <p class="final-line reveal-up">Ну что, Вань.</p>
+    <p class="final-line final-line--pause reveal-up">Теперь ты знаешь обо мне немного больше.</p>
+
+    <div class="final-actions reveal-up">
+      <a href="https://github.com/Sttarfall?tab=repositories" class="btn btn-outline" data-placeholder="project-code">ПОСМОТРЕТЬ КОД</a>
+      <a href="#projects" class="btn btn-outline">МОИ ПРОЕКТЫ</a>
+      <a href="@Qbedolaga(мое тг)" class="btn btn-outline" data-placeholder="contact-email">НАПИСАТЬ МНЕ</a>
+    </div>
+
+    <p class="final-quote reveal-up">Я не знаю, какое место займу в конкурсе.<br>Но теперь я точно знаю, что могу сделать сайт, который сам хотел бы показать.</p>
+
+    <p class="final-signature reveal-up">Арыслан, 17 лет.<br><span class="accent-text">Будущий разработчик.</span></p>
+  </section>
+
+  <footer class="site-footer">
+    <p>АРЫСЛАН.EXE — сделано с нуля, без шаблонов.(есть секретка) <span class="konami-hint">↑↑↓↓←→←→</span></p>
+  </footer>
+
+</main>
+
+<!-- ================= EASTER EGG OVERLAY ================= -->
+<div class="egg-overlay" id="eggOverlay" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="egg-box">
+    <p class="egg-title">ТЫ НАШЁЛ СЕКРЕТКУ.</p>
+    <p class="egg-sub">+100 к внимательности.</p>
+    <p class="egg-thanks">Спасибо, что действительно посмотрел сайт.</p>
+    <button class="btn btn-ghost" id="eggClose">ЗАКРЫТЬ</button>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
